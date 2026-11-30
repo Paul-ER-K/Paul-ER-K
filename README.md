@@ -6,6 +6,7 @@
 
 ## Goals
 *  Complete **AB-900 Certification Exam** during 26-27 winter break
+*  Aspiring System Administrator / IT Systems Engineer
 
 
 ## Skills
