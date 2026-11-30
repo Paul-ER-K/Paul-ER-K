@@ -14,7 +14,7 @@
 
 ## Connect
 
-* **LinkedIn:** https://www.linkedin.com/in/paul-er-kennedy/
+* **LinkedIn:** [https://www.linkedin.com/in/paul-er-kennedy/]
 
 
 
